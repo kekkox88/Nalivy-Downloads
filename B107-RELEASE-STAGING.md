@@ -1,38 +1,53 @@
-# Nalivy Simply Free 5.0.0 · B107 — Ragnarök (staging)
+# Nalivy Simply Free 5.2.1 · B107 — Ragnarök (staging)
  
-**Non pubblicata.** Questa preparazione non autorizza la release, non contiene checksum inventati e non modifica il feed attivo B106. Non pubblicare APK parziali. Tag proposto: `v5.0.0-b107-rc1`; titolo: **Nalivy 5.0.0 — Ragnarök · RC**.
+**Non pubblicata.** Questa preparazione non autorizza la release, non contiene checksum inventati e non modifica il feed attivo B106. Non pubblicare APK parziali. Tag proposto: `v5.2.1-b107-rc1`; titolo: **Nalivy 5.2.1 — Ragnarök · RC**.
 
 ## Note di rilascio / Release notes
 
-Dal sibilo dell'Eclissi, un nuovo mondo.
+🌑 **NALIVY SIMPLY FREE 5.2.1 — RAGNARÖK · Build 107**
 
-- Simply Comfort — Un’esperienza più naturale e personale.
-- Simply Intelligence — Un’intelligenza discreta, facoltativa e al tuo servizio.
-- Aura Eclipse & Nuvola — Un motore audio ulteriormente affinato.
-- Simply Life — Nuove attenzioni per musica, podcast e ascolto quotidiano.
+Dal sibilo dell’Eclissi, un nuovo mondo. Tutto più Simply.
 
-Non vi sveleremo tutto. **A voi scoprire il nuovo mondo.**
+Cinque guardiani. Un’unica armonia.
 
-Pure music. Simply.
+☁️ Nuvola — Odino · 🐯 Tigro — Thor · 🐳 Whale — Loki · 🐦 Colibrì — Hermóðr · 🦆 Gastone — Heimdall
 
-English:
-- Simply Comfort — A more natural, personal experience.
-- Simply Intelligence — Discreet, optional intelligence at your service.
-- Aura Eclipse & Nuvola — Further refined audio engine.
-- Simply Life — New touches for music, podcasts and everyday listening.
+- Aura Eclipse & Nuvola — coordinamento adattivo e priorità alla copertura di riproduzione.
+- YTV — YouTube Video come percorso aggiuntivo di recupero e ascolto.
+- Gastone — code progressive e continuità di riproduzione.
+- Simply Smart — intelligenza adattiva opzionale; Smart Sources, Memory, Discovery e Load.
+- Smart Storage, Rendering, Artwork e Display — gestione adattiva delle risorse e coerenza visiva.
+- Smart Download — preferenze di qualità indipendenti tra streaming e download.
+- Simply Companion — Onboarding, Induction, Guide, Tips & Tricks e novità contestuali.
+- Simply Podcasts, Vault e Comfort — navigazione e configurazione più intuitive.
 
-Discover the new world for yourselves. Pure music. Simply.
+A voi scoprire il nuovo mondo! Grazie alla community Neptune e ai tester.
+
+**English** — From the Eclipse, a new world. Five guardians. One harmony.
+
+- Aura Eclipse & Nuvola — adaptive source coordination and playback coverage first.
+- YTV — YouTube Video as an additional listening and recovery path.
+- Gastone — progressive queues and playback continuity.
+- Simply Smart — optional adaptive intelligence; Smart Sources, Memory, Discovery and Load.
+- Smart Storage, Rendering, Artwork and Display — adaptive resource management and visual consistency.
+- Smart Download — independent streaming and download quality preferences.
+- Simply Companion — Onboarding, Induction, Guide, Tips & Tricks and contextual release news.
+- Simply Podcasts, Vault and Comfort — more intuitive navigation and configuration.
+
+Welcome to the new world. Pure music. Simply.
+
+Le novità sono obiettivi della RC in attesa del collaudo; disponibilità e prestazioni non garantite.
 
 ## Gate di pubblicazione
 
 - [ ] Preflight ARM64, ARMv7a e TV, lint, JVM, R8 e build RC firmate dallo stesso commit approvato (non congelare un HEAD prima del termine delle correzioni).
-- [ ] Firma identica alla B106; package `com.kekkox88.nalivy.expressive`; versionName 5.0.0 e versionCode 107; ABI corretta e TV universal.
+- [ ] Firma identica alla B106; package `com.kekkox88.nalivy.expressive`; versionName 5.2.1 e versionCode 107; ABI corretta e TV universal.
 - [ ] Aggiornamento in-place da B106, riproduzione, podcast, Android Auto e TV; documentare limitazioni reali.
 - [ ] Audit licenze e Corresponding Source della revisione esatta, senza credenziali o dati privati.
 - [ ] Preparare una GitHub Release in draft, marcarla prerelease e caricare:
-  - `Nalivy-Simply-Free-5.0.0-B107-RC-ARM64.apk`
-  - `Nalivy-Simply-Free-5.0.0-B107-RC-ARMv7a.apk`
-  - `Nalivy-Simply-Free-5.0.0-B107-RC-TV.apk`
+  - `Nalivy-Simply-Free-5.2.1-B107-RC-ARM64.apk`
+  - `Nalivy-Simply-Free-5.2.1-B107-RC-ARMv7a.apk`
+  - `Nalivy-Simply-Free-5.2.1-B107-RC-TV.apk`
   - `SHA256SUMS.txt`
   - archivio `Corresponding-Source*.zip`
 - [ ] Approvazione esplicita. Integrare il guard del sito prima della pubblicazione; preservare `docs/updates/stable.json` B106 fino alla verifica finale.
