@@ -10,16 +10,19 @@ import urllib.parse
 import urllib.request
 
 REPO = "kekkox88/Nalivy-Downloads"
-PREFIX = "Nalivy-Simply-Free-5.0.0-B107-RC-"
+PREFIX = "Nalivy-Simply-Free-5.2.1-B107-RC-"
 ASSETS = {"arm64-v8a": PREFIX + "ARM64.apk",
           "armeabi-v7a": PREFIX + "ARMv7a.apk",
           "universal": PREFIX + "TV.apk"}
 NOTES = [
-    "Simply Comfort — Un’esperienza più naturale e personale.",
-    "Simply Intelligence — Un’intelligenza discreta, facoltativa e al tuo servizio.",
-    "Aura Eclipse & Nuvola — Un motore audio ulteriormente affinato.",
-    "Simply Life — Nuove attenzioni per musica, podcast e ascolto quotidiano.",
-    "A voi scoprire il nuovo mondo. Pure music. Simply."
+    "Aura Eclipse & Nuvola — coordinamento adattivo e priorità alla copertura di riproduzione.",
+    "YTV — YouTube Video come percorso aggiuntivo di recupero e ascolto.",
+    "Gastone — code progressive e continuità di riproduzione.",
+    "Simply Smart — intelligenza adattiva opzionale; Smart Sources, Memory, Discovery e Load.",
+    "Smart Storage, Rendering, Artwork e Display — gestione adattiva delle risorse e coerenza visiva.",
+    "Smart Download — preferenze di qualità indipendenti tra streaming e download.",
+    "Simply Companion — Onboarding, Induction, Guide, Tips & Tricks e novità contestuali.",
+    "Simply Podcasts, Vault e Comfort — navigazione e configurazione più intuitive."
 ]
 
 def digest(stream, limit=None):
@@ -39,7 +42,7 @@ def generate(release, directory, download):
     if release.get("draft") or not release.get("prerelease") or not release.get("published_at"):
         raise ValueError("Expected an actually published B107 prerelease")
     tag = release["tag_name"]
-    if tag != "v5.0.0-b107-rc1":
+    if tag != "v5.2.1-b107-rc1":
         raise ValueError("Unexpected B107 release tag")
     prefix = f"https://github.com/{REPO}/releases/download/{urllib.parse.quote(tag, safe='')}/"
     page = f"https://github.com/{REPO}/releases/tag/{urllib.parse.quote(tag, safe='')}"
@@ -94,7 +97,7 @@ def generate(release, directory, download):
         if records.get(name) != a["sha256"]:
             raise ValueError("Published checksum mismatch: " + name)
     return {"schema": 1, "channel": "rc", "status": "published",
-            "versionName": "5.0.0", "versionCode": 107,
+            "versionName": "5.2.1", "versionCode": 107,
             "packageName": "com.kekkox88.nalivy.expressive",
             "publishedAt": release["published_at"], "releasePage": page,
             "apks": results, "changelog": NOTES}
@@ -106,10 +109,10 @@ def download(url):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--apk-dir", type=pathlib.Path, required=True)
-    p.add_argument("--tag", default="v5.0.0-b107-rc1")
+    p.add_argument("--tag", default="v5.2.1-b107-rc1")
     p.add_argument("--output", type=pathlib.Path, required=True)
     args = p.parse_args()
-    if args.tag != "v5.0.0-b107-rc1":
+    if args.tag != "v5.2.1-b107-rc1":
         p.error("This generator is pinned to the proposed B107 tag")
     if args.output.name == "stable.json":
         p.error("Write a candidate file, not the active feed")
