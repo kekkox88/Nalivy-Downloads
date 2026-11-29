@@ -62,4 +62,4 @@ La B104 resta una baseline intermedia non pubblicata. Il candidato pubblico è 4
 
 ## B107 — Ragnarök (staging)
 
-La B106 pubblicata resta attiva durante la preparazione della 5.0.0/107. Vedere `B107-RELEASE-STAGING.md` nella radice e `tools/prepare_b107_ota.py`. Non sostituire il feed prima del gate completo e dell'approvazione.
+La B106 pubblicata resta attiva durante la preparazione della 5.2.1/107. Vedere `B107-RELEASE-STAGING.md` nella radice e `tools/prepare_b107_ota.py`. Non sostituire il feed prima del gate completo e dell'approvazione.
