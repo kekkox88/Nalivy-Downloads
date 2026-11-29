@@ -64,8 +64,10 @@ async function renderRelease() {
       const prefix = {'v4.1.0-b104-rc1':'Nalivy-Simply-Free-4.1.0-B104-RC-',
                       'v4.1.1-b105-rc1':'Nalivy-Simply-Free-4.1.1-B105-RC-',
                       'v4.1.2-b106-rc1':'Nalivy-Simply-Free-4.1.2-B106-RC-',
-                      'v5.0.0-b107-rc1':'Nalivy-Simply-Free-5.0.0-B107-RC-'}[release.tag_name];
+                      'v5.0.0-b107-rc1':'Nalivy-Simply-Free-5.0.0-B107-RC-',
+                      'v5.3.0-b107':'Nalivy-Simply-Free-5.3.0-B107-Ragnarok-'}[release.tag_name];
       if (!prefix) return true;
+      if (release.tag_name === 'v5.3.0-b107' && release.prerelease !== false) return false;
       const base = RELEASES + '/download/' + release.tag_name + '/';
       const uploaded = a => a && a.state === 'uploaded' &&
         Number.isSafeInteger(a.size) && a.size > 0 && a.browser_download_url === base + a.name;
