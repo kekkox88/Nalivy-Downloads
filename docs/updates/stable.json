@@ -2,25 +2,37 @@
   "schema": 1,
   "channel": "rc",
   "status": "published",
-  "versionName": "5.3.0",
-  "versionCode": 107,
+  "versionName": "4.1.2",
+  "versionCode": 106,
   "packageName": "com.kekkox88.nalivy.expressive",
-  "publishedAt": "2026-12-31T20:59:48Z",
-  "releasePage": "https://github.com/kekkox88/Nalivy-Downloads/releases/tag/v5.3.0-b107-rc1",
+  "publishedAt": "2026-11-25T22:48:39Z",
+  "releasePage": "https://github.com/kekkox88/Nalivy-Downloads/releases/tag/v4.1.2-b106-rc1",
   "apks": [
     {
       "abi": "arm64-v8a",
-      "url": "https://github.com/kekkox88/Nalivy-Downloads/releases/download/v5.3.0-b107-rc1/Nalivy-Simply-Free-5.3.0-B107-RC-ARM64.apk",
-      "sha256": "09bfc4c47ba4915debe856ef8b0b91bdf359986e1ec72e05fc329d9c07c554ed",
-      "sizeBytes": 10740597
+      "url": "https://github.com/kekkox88/Nalivy-Downloads/releases/download/v4.1.2-b106-rc1/Nalivy-Simply-Free-4.1.2-B106-RC-ARM64.apk",
+      "sha256": "75fa572d1c4810f781b46c602365641973d2df68d45751e946672739b183e57a",
+      "sizeBytes": 13221469
+    },
+    {
+      "abi": "armeabi-v7a",
+      "url": "https://github.com/kekkox88/Nalivy-Downloads/releases/download/v4.1.2-b106-rc1/Nalivy-Simply-Free-4.1.2-B106-RC-ARMv7a.apk",
+      "sha256": "5f746b905ff6f11d15407a66345689723888c143f44fab8ffa86d9358f841773",
+      "sizeBytes": 13056597
+    },
+    {
+      "abi": "universal",
+      "url": "https://github.com/kekkox88/Nalivy-Downloads/releases/download/v4.1.2-b106-rc1/Nalivy-Simply-Free-4.1.2-B106-RC-TV.apk",
+      "sha256": "d99146c34658bda2ff06d2971ed0fbb20e6894d04add6d108f9d3e086aca7006",
+      "sizeBytes": 13810423
     }
   ],
   "changelog": [
-    "Immersive: palette reattiva Material 3, colori dinamici su Android 12+ (Dark, Light, AMOLED).",
-    "Seek sulla copertina senza conflitti; soglia di collapse tramite derivedStateOf.",
-    "Performance: blur e glow dei testi disattivati in modalità economy; durate dai token MotionScalePref.",
-    "Core 1.3.57: pre-search parallelo a 2 lane, negative cache mirata con ISRC, hint nc_quality_first.",
-    "Fix import mancante in ImmersiveMiniPlayer.",
-    "Release Candidate: solo ARM64; ARMv7a e TV non inclusi in questa build."
+    "Playback First: maggiore finestra per i tentativi di recupero, con priorità alla riproducibilità.",
+    "Aura Eclipse: matching internazionale, edizioni neutre, recupero dei riferimenti YTM e sorgenti alternative.",
+    "Nuvola: Colibri Emergency e Simply Rescue, nel budget disponibile e senza modificare la modalità scelta.",
+    "Simply Recording Memory YTM, diagnostica degli avvii e recupero degli stream rifiutati.",
+    "Libreria e menu playlist più compatti; Vault semplificato.",
+    "Release Candidate: ARM64, ARMv7a e TV universal; primo riscontro positivo di riproduzione, collaudo esteso non completato."
   ]
 }
