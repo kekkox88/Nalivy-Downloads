@@ -1,38 +1,24 @@
 {
   "schema": 1,
-  "channel": "rc",
+  "channel": "stable",
   "status": "published",
-  "versionName": "4.1.2",
-  "versionCode": 106,
+  "versionName": "1.1.0",
+  "versionCode": 110,
   "packageName": "com.kekkox88.nalivy.expressive",
-  "publishedAt": "2026-11-25T22:48:39Z",
-  "releasePage": "https://github.com/kekkox88/Nalivy-Downloads/releases/tag/v4.1.2-b106-rc1",
+  "publishedAt": "2027-01-01T20:53:39Z",
+  "releasePage": "https://github.com/kekkox88/Nalivy-Downloads/releases/tag/v1.1.0-modular-edition",
   "apks": [
     {
       "abi": "arm64-v8a",
-      "url": "https://github.com/kekkox88/Nalivy-Downloads/releases/download/v4.1.2-b106-rc1/Nalivy-Simply-Free-4.1.2-B106-RC-ARM64.apk",
-      "sha256": "75fa572d1c4810f781b46c602365641973d2df68d45751e946672739b183e57a",
-      "sizeBytes": 13221469
-    },
-    {
-      "abi": "armeabi-v7a",
-      "url": "https://github.com/kekkox88/Nalivy-Downloads/releases/download/v4.1.2-b106-rc1/Nalivy-Simply-Free-4.1.2-B106-RC-ARMv7a.apk",
-      "sha256": "5f746b905ff6f11d15407a66345689723888c143f44fab8ffa86d9358f841773",
-      "sizeBytes": 13056597
-    },
-    {
-      "abi": "universal",
-      "url": "https://github.com/kekkox88/Nalivy-Downloads/releases/download/v4.1.2-b106-rc1/Nalivy-Simply-Free-4.1.2-B106-RC-TV.apk",
-      "sha256": "d99146c34658bda2ff06d2971ed0fbb20e6894d04add6d108f9d3e086aca7006",
-      "sizeBytes": 13810423
+      "url": "https://github.com/kekkox88/Nalivy-Downloads/releases/download/v1.1.0-modular-edition/Nalivy-Modular-Edition-1.1.0-Build110-ARM64.apk",
+      "sha256": "8b5b498d6e673b6cc7524f47e548ff94a281e6d8e185fc332eed1a2b5ece824a",
+      "sizeBytes": 10722072
     }
   ],
   "changelog": [
-    "Playback First: maggiore finestra per i tentativi di recupero, con priorità alla riproducibilità.",
-    "Aura Eclipse: matching internazionale, edizioni neutre, recupero dei riferimenti YTM e sorgenti alternative.",
-    "Nuvola: Colibri Emergency e Simply Rescue, nel budget disponibile e senza modificare la modalità scelta.",
-    "Simply Recording Memory YTM, diagnostica degli avvii e recupero degli stream rifiutati.",
-    "Libreria e menu playlist più compatti; Vault semplificato.",
-    "Release Candidate: ARM64, ARMv7a e TV universal; primo riscontro positivo di riproduzione, collaudo esteso non completato."
+    "Splash Nalivy: zoom-in lento e più intenso (0.72 → 1.24), emblema su luce ciano, visibile circa 2,9 s; rispetto di Riduci animazioni e Risparmio energetico; temi Light, Dark e AMOLED.",
+    "Player immersivo: copertina a tutto schermo dietro i controlli, con Ken Burns lento durante la riproduzione e velo sfumato per la leggibilità in Light, Dark e AMOLED.",
+    "Tasto Play Neptune Bloom: più grande (72 dp, glifo 36 dp, spinner 42 dp), con la forma a fiore/liquido e la molla alla pressione già di Echo Neptune.",
+    "Versione: versionName 1.1.0, versionCode 110, package com.kekkox88.nalivy.expressive."
   ]
 }
